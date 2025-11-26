@@ -79,3 +79,45 @@ Create Virtual Environment
 python -m venv venv
 venv\Scripts\activate
 ```
+
+Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Run Backend (FastAPI Server)
+
+```bash
+uvicorn api.main:app --reload
+```
+
+###API will run at:
+👉 http://127.0.0.1:8000
+👉 http://127.0.0.1:8000/docs
+(Swagger UI)
+
+Run Frontend
+
+```bash
+frontend/index.html
+```
+
+##Tech Stack
+###Machine Learning
+
+- Random Forest Classifier
+- StandardScaler
+- Numpy / Pandas
+
+###Backend
+
+- FastAPI
+- Uvicorn
+- Joblib
+
+###Frontend
+
+- Tailwind CSS
+- HTML / JavaScript
+- Fetch API
