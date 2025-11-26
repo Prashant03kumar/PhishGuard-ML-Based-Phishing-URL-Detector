@@ -92,7 +92,8 @@ Run Backend (FastAPI Server)
 uvicorn api.main:app --reload
 ```
 
-###API will run at:
+### API will run at:
+
 👉 http://127.0.0.1:8000
 👉 http://127.0.0.1:8000/docs
 (Swagger UI)
@@ -103,20 +104,21 @@ Run Frontend
 frontend/index.html
 ```
 
-##Tech Stack
-###Machine Learning
+## Tech Stack
+
+### Machine Learning
 
 - Random Forest Classifier
 - StandardScaler
 - Numpy / Pandas
 
-###Backend
+### Backend
 
 - FastAPI
 - Uvicorn
 - Joblib
 
-###Frontend
+### Frontend
 
 - Tailwind CSS
 - HTML / JavaScript

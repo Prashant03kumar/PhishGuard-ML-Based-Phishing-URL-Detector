@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Phishing Websites</title>
+
+    <!-- Tailwind CSS -->
+    <link href="output.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-gray-100 min-h-screen flex flex-col">
+    <!-- Navbar -->
+    <nav class="bg-blue-700 text-white py-4 shadow">
+      <div class="max-w-6xl mx-auto flex justify-between items-center px-4">
+        <h1 class="text-xl font-bold">Phishing Website Detector</h1>
+
+        <ul class="flex gap-6 text-lg">
+          <li><a href="index.html" class="hover:text-gray-200">Home</a></li>
+          <li>
+            <a
+              href="about.html"
+              class="hover:text-gray-200 font-semibold underline"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://github.com/Prashant03kumar/PhishGuard-ML-Based-Phishing-URL-Detector"
+              target="_blank"
+              class="hover:text-gray-200"
+            >
+              GitHub
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Content Section -->
+    <main
+      class="max-w-4xl mx-auto mt-10 p-6 bg-white rounded-lg shadow-md text-gray-800 m-2"
+    >
+      <h2 class="text-3xl font-bold mb-4 text-blue-700">
+        What is a Phishing Website?
+      </h2>
+
+      <p class="leading-relaxed text-lg mb-4">
+        A <strong>phishing website</strong> is a fraudulent site created to
+        trick users into revealing sensitive information such as passwords,
+        credit card numbers, or personal data. Cybercriminals design these sites
+        to look almost identical to legitimate ones, such as banks, e-commerce
+        platforms, or email services.
+      </p>
+
+      <h3 class="text-2xl font-semibold mt-6 mb-2">
+        🔍 How Phishing Websites Trick You
+      </h3>
+
+      <ul class="list-disc pl-6 text-lg space-y-2">
+        <li>
+          Imitating well-known websites (e.g., “paypa1.com instead of
+          paypal.com”).
+        </li>
+        <li>
+          Creating a sense of urgency (“Your account is locked! Verify now!”).
+        </li>
+        <li>Sending fake emails or SMS links claiming to be official.</li>
+        <li>Using shortened or suspicious URLs to hide their identity.</li>
+        <li>Asking users to enter login or payment details.</li>
+      </ul>
+
+      <h3 class="text-2xl font-semibold mt-6 mb-2">
+        ⚠️ Warning Signs of a Phishing Website
+      </h3>
+
+      <ul class="list-disc pl-6 text-lg space-y-2">
+        <li>Strange or misspelled URLs (e.g., <em>facebo0k-login.net</em>).</li>
+        <li>No SSL certificate (http:// instead of https://).</li>
+        <li>Poor design, broken images, or grammatical mistakes.</li>
+        <li>Requests for sensitive information immediately.</li>
+        <li>Pop-up login forms or fake security alerts.</li>
+      </ul>
+
+      <h3 class="text-2xl font-semibold mt-6 mb-2">
+        🛡 How to Protect Yourself
+      </h3>
+
+      <ul class="list-disc pl-6 text-lg space-y-2">
+        <li>Always check the website's domain name carefully.</li>
+        <li>Do not click on suspicious links from messages or emails.</li>
+        <li>Never enter sensitive details on sites you do not trust.</li>
+        <li>Use multi-factor authentication wherever possible.</li>
+        <li>Verify the sender before responding to emails.</li>
+        <li>Use a phishing detector tool like this project.</li>
+      </ul>
+
+      <h3 class="text-2xl font-semibold mt-6 mb-2">🧠 About This Project</h3>
+
+      <p class="leading-relaxed text-lg">
+        This project uses a
+        <strong>Machine Learning-based prediction model</strong> to analyze URL
+        features and determine whether a website is safe or potentially harmful.
+        It examines more than 40 extracted features from the URL, such as domain
+        structure, redirection patterns, SSL validity, domain age, and more.
+      </p>
+
+      <p class="leading-relaxed text-lg mt-4">
+        Our goal is to help users stay safe online by identifying suspicious
+        websites before any damage occurs.
+      </p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-4 text-center mt-6 text-sm">
+      © 2025 Phishing Website Detection | Stay Safe Online
+    </footer>
+  </body>
+</html>
