@@ -1,0 +1,4 @@
+model/*.pkl
+venv/
+*.pyc
+__pycache__/

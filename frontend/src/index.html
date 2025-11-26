@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phishing Website Detection</title>
+
+    <!-- Tailwind -->
+    <link href="output.css" rel="stylesheet" />
+
+    <!-- JS -->
+    <script defer src="script.js"></script>
+  </head>
+
+  <body class="bg-gray-100 min-h-screen flex flex-col">
+    <!-- Navbar -->
+    <nav class="bg-blue-700 text-white py-4 shadow">
+      <div class="max-w-6xl mx-auto flex justify-between items-center px-4">
+        <h1 class="text-xl font-bold">Phishing Website Detector</h1>
+
+        <ul class="flex gap-6 text-lg">
+          <li><a href="#" class="hover:text-gray-200">Home</a></li>
+          <li><a href="#" class="hover:text-gray-200">About</a></li>
+          <li>
+            <a
+              href="https://github.com/YOUR_GITHUB"
+              target="_blank"
+              class="hover:text-gray-200"
+            >
+              GitHub
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Section -->
+    <main
+      class="grow flex flex-col justify-center items-center text-center mt-10"
+    >
+      <h2 class="text-3xl font-semibold text-gray-800 mb-4">
+        Enter a Website URL to Check
+      </h2>
+
+      <div class="w-full max-w-lg">
+        <input
+          id="urlInput"
+          type="text"
+          placeholder="https://example.com"
+          class="w-full px-4 py-3 border rounded-lg shadow-sm focus:ring-2 focus:ring-blue-500 outline-none"
+        />
+      </div>
+
+      <button
+        id="analyzeBtn"
+        class="mt-4 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg shadow"
+      >
+        Analyze URL
+      </button>
+
+      <!-- Result -->
+      <div id="result" class="mt-8 w-full max-w-lg"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-4 text-center text-sm">
+      © 2025 Phishing Website Detection | All Rights Reserved
+    </footer>
+  </body>
+</html>
